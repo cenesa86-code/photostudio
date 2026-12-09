@@ -3,6 +3,117 @@
 <head>
     <title>my photography website</title>
     <link rel="stylesheet" href="style.css">
+    <style>
+  body { background: purple; color: white; font-family: Arial; margin: 0; text-align: center; }
+  header { background: #222; padding: 20px; }
+  nav a { color: white; margin: 0 12px; text-decoration: none; font-weight: bold; }
+  section { padding: 40px 20px; }
+  .btn, .whatsapp-btn { display: inline-block; background: #25D366; color: white; padding: 12px 22px; border-radius: 25px; text-decoration: none; font-weight: bold; margin-top: 15px; }
+  .btn { background: white; color: purple; }
+  img { max-width: 90%; border-radius: 10px; }
+  .float-whatsapp { position: fixed; bottom: 20px; right: 20px; background: #25D366; color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 30px; text-decoration: none; }
+</style>
 </head>
-<body>
+<body bgcolor="purple">
+<header>
+    <h1>PHOTO STUDIO</h1>
+    <nav>
+        <a href="#home.html">HOME</a>
+        <a href="#gallery.html">GALLERY</a>
+        <a href="#about.html">ABOUT</a>
+        <a href="#contact.html">CONTACT</a>
+    </nav>
+</header>
+<br>
+<section id="home" class="hero">
+    <selection id="home.html">
+    <h2>Captured every moment</h2>
+    <p>Beautiful pictures captured using special photographic equipments</p>
+    <p>Some of the equipments were a gift from the government as away of appreciation</p>
+<a href="#gallery" class="btn">View gallery</a>
+</selection>
+</section>
+
+<section id="gallery">
+    <selection id="gallery.html">
+    <h2>My photography gallery</h2>
+    <div class="Gallery">
+        <img src="IMG-20261021-WA0000.jpg"  height="400px" width="800px">
+        <p>The image above was captured by Hariet letting one of the photographer at 5pm in the evening displaying the beautiful sunset</p>
+        <img src="IMG-20261206-WA0009.jpg"  height="800px" width="800px">
+        <p>As we were heading to the venue some of our photographers took pictures as one way of making more memories. </p>
+        <img src="IMG-20261207-WA3838.jpg">
+        <p>The camera above is one of the modern cameras used by some of our photographers to capture some of the moments. </p>
+    </div>
+    </selection>
+<section id="about">
+    <selection id="about.html">
+    <h2>About us</h2>
+    <p>we capture special moments through creative photography</p>
+    <p>and mostly specify on making our outputs clear and reliable to everyone</p>
+    <p>We also honor both modern and traditional technology and therefore are in possesion of several modern and traditional equipments.</p>
+    <p>moreover our photographers have worked with most of the big companies and are very well experienced</p>
+</section>
+</selection>
+
+<!--PERSONAL INFORMATION-->
+<section class="container" id="contact">
+    <h2 class="section-title">Personal Information</h2>
+
+    <p class="intro">
+        please complete the form below
+    </p>
+
+    <div class="form-card">
+        <form action="#" method="post">
+            <label for="name">Full Name</label>
+            <input type="text" id="name"
+                   name="name" placeholder="Enter your full name"
+                   required>
+        
+            <label for="father">Father's Name</label>
+            <input type="text" id="father"
+                   name="father" placehoder="Enter fathers's name">
+
+            <label>Gender</label>
+
+            <div class="gender"
+                <label>
+                    <input type="radio" name="gender"
+                           value="male"> Male
+                </label>
+
+                <label>
+                    <input type="radio" name="gender"
+                           value="female"> Female
+                </label>
+            </div
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email"
+                   name="email" placeholder="example@gmail.com"
+                   required>
+            
+            <button type="submit">Submit Information</button>
+        </form>
+    </div
+</section>
+
     
+</selection>
+ <h2>Contact Us / Book a Shoot</h2>
+  <p>Weddings, portraits, events &amp; products — let's talk!</p>
+  <p>📞 Phone: <a href="tel:+254797779228" style="color:white;">+254 797 779 228</a><br>
+     📧 Email: <a href="mailto:cenesa86@gmail.com" style="color:white;">cenesa86@gmail.com</a></p>
+  <a class="whatsapp-btn" href="https://wa.me/254797779228?text=Hi!%20I%20saw%20your%20photography%20website%20and%20want%20to%20book%20a%20shoot">Chat on WhatsApp</a>
+</section>
+
+<a class="float-whatsapp" href="https://wa.me/254797779228?text=Hi!%20I%20want%20to%20book%20a%20shoot">💬</a>
+
+
+<footer>
+    <p>&copy; 2026 photo studio.All rights reserved.</p> 
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
